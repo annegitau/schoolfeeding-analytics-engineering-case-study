@@ -1,10 +1,10 @@
-# From Tap to Meal: Food4Education Analytics Engineering Case Study
+# From Tap to Meal: School Feeding Analytics Engineering Case Study
 
 > A hypothetical analytics engineering case study exploring how a reliable, governed data platform could support meal operations at scale using **BigQuery, dbt, Python, and automated data-quality controls**.
 
 ## About this project
 
-Food4Education operates a technology-enabled school feeding model where operational data spans meal production, deliveries, schools, payments, and meal consumption through Tap2Eat.
+School Feeding operates a technology-enabled school feeding model where operational data spans meal production, deliveries, schools, payments, and meal consumption through Tap2Eat.
 
 This project asks a simple operational question:
 
@@ -12,7 +12,7 @@ This project asks a simple operational question:
 
 I built a synthetic analytics engineering pipeline to explore how these data sources could be integrated into a reliable analytical model as an organisation scales.
 
-**Important:** This is an independent portfolio project created using synthetic data and publicly available information. It does not use or represent Food4Education's internal data, systems, architecture, thresholds, or business rules.
+**Important:** This is an independent portfolio project created using synthetic data and publicly available information. It does not use or represent School Feeding's internal data, systems, architecture, thresholds, or business rules.
 
 ---
 ## Operational Dashboard
